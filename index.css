@@ -1,0 +1,19 @@
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.right-all{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.right-all a{
+    border-left: solid black 3px;
+    margin: 5px;
+}
+.right-all a div{
+    margin-top: 8px;
+    display: flex;
+    justify-content: center;
+}
